@@ -1,0 +1,18 @@
+.auth-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  &__msg {
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    font-size: 0.9rem;
+  }
+
+  &__switch {
+    display: flex;
+    justify-content: center;
+  }
+}
