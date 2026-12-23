@@ -1,0 +1,15 @@
+.dashboard-layout {
+  min-height: 100vh;
+  background: var(--color-bg);
+
+  &__header {
+    background: var(--color-primary);
+    color: #fff;
+    padding: var(--space-3) var(--space-4);
+  }
+
+  &__main {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+}
