@@ -1,0 +1,17 @@
+.vaca-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+  }
+
+  &__amount {
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+}
